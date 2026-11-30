@@ -39,15 +39,6 @@
       "changeable": 1
     },
     {
-      "api": "https://ys.cxkjg.cn/api/provide/vod?source=1208629981",
-      "filterable": 1,
-      "key": "source_1208629981",
-      "name": "02·📡 HD(SN)",
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 1
-    },
-    {
       "key": "红牛资源",
       "name": "03·红牛资源(切)",
       "type": 1,
@@ -199,28 +190,10 @@
       "changeable": 1
     },
     {
-      "key": "my_extra_ys_05",
-      "name": "26·📡 速博",
-      "type": 1,
-      "api": "https://ys.cxkjg.cn/api/provide/vod?source=1016684692",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
       "key": "my_extra_ys_06",
       "name": "27·📡 红牛",
       "type": 1,
       "api": "https://ys.cxkjg.cn/api/provide/vod?source=2761253814",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "my_extra_ys_07",
-      "name": "28·📡 U酷",
-      "type": 1,
-      "api": "https://ys.cxkjg.cn/api/provide/vod?source=4194624554",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
