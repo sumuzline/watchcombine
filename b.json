@@ -20,13 +20,11 @@
   "sites": [
     {
       "key": "my_douban_rank",
-      "name": "00·豆瓣片库 | 榜单",
-      "type": 3,
-      "api": "csp_Douban",
-      "jar": "https://sumuzline.github.io/watchcombine/l.bin",
-      "searchable": 1,
+      "name": "00·豆瓣片单 | 精选",
+      "type": 1,
+      "api": "https://sumuzline.github.io/watchcombine/d.json",
+      "searchable": 0,
       "quickSearch": 1,
-      "filterable": 1,
       "changeable": 0
     },
     {
