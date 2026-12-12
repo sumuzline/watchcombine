@@ -19,13 +19,14 @@
   ],
   "sites": [
     {
-      "key": "my_douban_rank",
-      "name": "00·豆瓣片库 | 榜单",
+      "key": "my_douban",
+      "name": "00·豆瓣片库",
       "type": 3,
-      "api": "csp_Douban",
+      "api": "https://cdn.jsdelivr.net/gh/hjdhnx/dr_py@main/libs/drpy2.min.js",
+      "ext": "https://sumuzline.github.io/watchcombine/r.js",
       "jar": "https://sumuzline.github.io/watchcombine/l.bin",
-      "searchable": 1,
-      "quickSearch": 1,
+      "searchable": 0,
+      "quickSearch": 0,
       "filterable": 1,
       "changeable": 0
     },
