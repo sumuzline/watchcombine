@@ -1,14 +1,6 @@
 {
   "lives": [
     {
-      "name": "央视频道·综合(自动更新)",
-      "type": 0,
-      "url": "https://guovin.github.io/iptv-api/result.m3u",
-      "playerType": 1,
-      "epg": "",
-      "logo": ""
-    },
-    {
       "name": "Clun直播test(备用)",
       "type": 0,
       "url": "https://clun.top/lib/iptv_test.m3u",
@@ -92,64 +84,12 @@
       "quickSearch": 0
     },
     {
-      "key": "创享",
-      "name": "11·创享 | 采集",
-      "type": 1,
-      "api": "https://ys.cxkjg.cn/api/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1
-    },
-    {
       "key": "淘片资源",
       "name": "14·❤淘片资源",
       "type": 1,
       "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
       "searchable": 1,
       "quickSearch": 1
-    },
-    {
-      "key": "极速资源",
-      "name": "16·影视 | 极速[直连]",
-      "type": 1,
-      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "categories": [
-        "欧美剧",
-        "香港剧",
-        "韩剧",
-        "日剧",
-        "马泰剧",
-        "动作片",
-        "爱情片",
-        "喜剧片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "记录片",
-        "动漫",
-        "内地剧",
-        "动画片",
-        "中国动漫",
-        "日本动漫",
-        " 欧美动漫",
-        "综艺",
-        "台湾剧",
-        "体育赛事",
-        "大陆综艺",
-        "日韩综艺",
-        "港台综艺",
-        "欧美综艺",
-        "灾难片",
-        "悬疑片",
-        "犯罪片",
-        "奇幻片",
-        "短剧"
-      ],
-      "header": {
-        "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
-      },
-      "quickSearch": 0
     },
     {
       "key": "360",
@@ -188,46 +128,10 @@
       "changeable": 1
     },
     {
-      "key": "my_extra_ys_06",
-      "name": "27·📡 红牛",
-      "type": 1,
-      "api": "https://ys.cxkjg.cn/api/provide/vod?source=2761253814",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "my_extra_ys_08",
-      "name": "29·📡 光速",
-      "type": 1,
-      "api": "https://ys.cxkjg.cn/api/provide/vod?source=4247318859",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
       "key": "auto_20261111131900_1",
       "name": "32·7-非凡 | 采集",
       "type": 1,
       "api": "https://ffzy4.tv/api.php/provide/vod",
-      "quickSearch": 1,
-      "searchable": 1,
-      "changeable": 1
-    },
-    {
-      "key": "auto_20261111131900_2",
-      "name": "33·🍀┃非凡┃资源·二月红接口 | 采集",
-      "type": 1,
-      "api": "http://ffzy5.tv/api.php/provide/vod",
-      "quickSearch": 1,
-      "searchable": 1,
-      "changeable": 1
-    },
-    {
-      "key": "auto_20261116210057_1",
-      "name": "34·西瓜资源 | 采集",
-      "type": 1,
-      "api": "https://xiguazy.tv/api.php/provide/vod",
       "quickSearch": 1,
       "searchable": 1,
       "changeable": 1
@@ -260,24 +164,6 @@
       "changeable": 1
     },
     {
-      "key": "auto_20261208171806_2",
-      "name": "38·西瓜┃采集 | 采集",
-      "type": 1,
-      "api": "https://caiji.xgzyapi.com/api.php/provide/vod/",
-      "quickSearch": 1,
-      "searchable": 1,
-      "changeable": 1
-    },
-    {
-      "key": "auto_20261208171806_3",
-      "name": "39·量子影视 | 采集",
-      "type": 1,
-      "api": "https://www.lzzy.tv/api.php/provide/vod",
-      "quickSearch": 1,
-      "searchable": 1,
-      "changeable": 1
-    },
-    {
       "key": "auto_20261208171806_4",
       "name": "40·360资源ZZ | 采集",
       "type": 1,
@@ -300,6 +186,15 @@
       "name": "42·非凡┃采集 | 采集",
       "type": 1,
       "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "quickSearch": 1,
+      "searchable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "auto_20261214210058_1",
+      "name": "43·母鸡资源 | 采集",
+      "type": 1,
+      "api": "https://mujiziyuan07.com/api.php/provide/vod",
       "quickSearch": 1,
       "searchable": 1,
       "changeable": 1
