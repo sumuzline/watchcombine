@@ -119,15 +119,6 @@
       "changeable": 1
     },
     {
-      "key": "my_extra_api_04",
-      "name": "25·❤百度",
-      "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
       "key": "auto_20261111131900_1",
       "name": "32·7-非凡 | 采集",
       "type": 1,
